@@ -1,0 +1,19 @@
+[package]
+name = "quarry"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Columnar analytics storage format with a self-describing on-disk layout"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/mxtxtrxn/Quarry-v2"
+
+[dependencies]
+
+[[bin]]
+name = "quarry"
+path = "src/main.rs"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
